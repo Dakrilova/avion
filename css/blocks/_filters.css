@@ -1,0 +1,26 @@
+.filters{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+}
+.filters_content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+.filters_title{
+    margin: 0;
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-style: 16px;
+    line-height: 140%;
+    color: var(--dark-primary);
+}
+.filters_item{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}

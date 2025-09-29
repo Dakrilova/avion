@@ -1,0 +1,86 @@
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    transition: var(--main-trs);
+    text-decoration: none;
+    width: 170px;
+    height: 55px;
+    border: none;
+    cursor: pointer;
+}
+.btn--theme-dark{
+    background-color: #6c537a;
+    color: var(--white);
+}
+.btn--theme-light{
+    background-color:var(--light-grey);
+    color: var(--dark-primary);
+   
+}
+.btn--theme-darker{
+    background: var(--dark-primary);
+    color: var(--white);
+}
+.btn--theme-white{
+    background: var(--white);
+    color: var(--dark-primary);
+}
+.btn--theme-dark:focus{
+    outline: none;
+
+}
+.btn--theme-darker:focus-visible{
+    outline: var(--outline);
+    outline-offset: var(--outline-ofset);
+}
+@media (any-hover: hover){
+    .btn--theme-dark:hover{
+        background-color: var(--light-grey);
+        color: var(--dark-primary);
+    }
+}
+.btn--theme-dark:active{
+        background-color: var(--light-grey);
+        color: var(--dark-primary);
+}
+@media (any-hover: hover){
+    .btn--theme-light:hover{
+        background-color: var(--primary);
+        color: var(--white);
+    }
+}
+.btn--theme-light:active{
+        background-color: var(--dark-primary);
+        color: var(--white);
+}
+@media (any-hover: hover){
+    .btn--theme-darker:hover{
+        background-color: var(--light-grey);
+        color: var(--dark-primary);
+    }
+}
+.btn--theme-darker:active{
+        background-color: var(--dark-primary);
+        color: var(--primary);
+}
+@media (any-hover: hover){
+    .btn--theme-white:hover{
+        background-color: var(--primary);
+        color: var(--white);
+    }
+}
+.btn--theme-white{
+        background-color: var(--dark-primary);
+        color: var(--white);
+}
+.btn:focus{
+    outline: none;
+}
+.btn:focus-visible{
+    outline: 2px dashed var(--dark-primary);
+    outline-offset: var(--outline-ofset);
+}

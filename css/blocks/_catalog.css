@@ -1,0 +1,19 @@
+.catalog{
+    padding: 36px 0;
+}
+.catalog_column{
+    grid-column: 3 span;
+    padding-top: 12px;
+}
+.catalog_wrapper{
+    grid-column: 9 span;
+}
+.catalog_products{
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--column-gap);
+    row-gap: 36px;
+}
+.catalog_item{
+    width: calc((100% - ((var(--elems) - 1) * var(--column-gap))) / (var(--elems)));
+}

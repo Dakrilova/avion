@@ -1,0 +1,92 @@
+.header{
+
+}
+.header_container {
+    display: flex;
+}
+.header_top-container {
+align-items: center;
+justify-content: space-between;
+}
+.header_bottom-container{
+    align-items: center;
+    justify-content: center;
+}
+.header_top{
+    background-color: var(--white);
+    padding: 23px 0;
+    --container-width: 1330px;
+
+}
+.header_details{
+    display: flex; 
+    align-items: center;
+    gap: 47px;
+}
+.header_list{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+.header_link{
+    font-weight: 400;
+    font-size: 16px;
+    color: #726e8d;
+    text-decoration: none;
+
+}
+.header_link:focus{
+    outline:none;
+}
+.header_link:focus-visible{
+    outline: var(--outline);
+    outline-offset: var(--outline-offset);
+}
+
+@media(any-hover:hover){
+    .header_link:hover{
+        color: var(--dark-primary);
+        outline: var(--outline);
+    transition: var(--main-trs);
+    }
+}
+.header_link:active{
+        color: var(--dark-primary);
+    }
+.header_buttons{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.header_button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2a254b;
+    
+}
+.header_bottom{
+    background: var(--light-grey);
+    padding: 20px 0 ;
+}
+.header_button:focus{
+    outline:none;
+}
+.header_button:focus-visible{
+    outline: var(--outline);
+    outline-offset: var(--outline-offset);
+}
+
+@media(any-hover:hover){
+    .header_button:hover{
+        color: #726e8d;
+        outline: var(--outline);
+    transition: var(--main-trs);
+    }
+}
+.header_button:active{
+    color: var(--dark-primary);
+}
+.header_button svg path{
+fill: currentColor;
+}

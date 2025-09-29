@@ -1,0 +1,56 @@
+*,
+*:before,
+*::after{
+    box-sizing: border-box;
+}
+.page{
+line-height: 1.5;
+}
+.page_body{
+    font-family: var(--font-family);
+    min-width: 390px;
+
+}
+.container{
+    margin: 0 auto;
+    max-width: calc(var(--container-width) + (var(--container-offset) * 2));
+    padding: 0 var(--container-offset);
+    width: 100%;
+}
+.list-reset{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.btn-reset {
+    border: none;
+    padding: 0;
+    background: transparent;
+    cursor:pointer;
+}
+
+img {
+    display: block;
+    object-fit: cover;
+}
+.visualy-hidden{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    clip: rect( 0 0 0 0);
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button{
+    -webkit-apperance: none;
+    -moz-apperance: none;
+    appearance: none;
+    margin: 0;
+}
+.stop-scroll{
+    overflow: hidden;
+}

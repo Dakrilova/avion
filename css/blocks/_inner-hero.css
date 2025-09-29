@@ -1,0 +1,25 @@
+.inner-hero{
+    display: flex;
+    align-items: flex-end;
+    min-height: 209px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding-bottom: 36px;
+}
+.inner-hero--all{
+    background-image: url("../../img/all-bg.png");
+}
+.inner-hero_title{
+    margin: 0;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 140%;
+    color: var(--white);
+}
+.inner-hero_content{
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: 36px;
+    min-height: 209px;
+}

@@ -1,0 +1,56 @@
+
+.about{
+background-color: var(--white);
+}
+.about_content{
+    display: flex;
+}
+.about_image{
+    display: block;
+    flex-shrink: 0;
+    width: 50%;
+    object-fit: cover;
+}
+.about_info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 50%;
+    padding-top: 72px;
+    padding-bottom: 54px;
+    padding-right: 50px;
+    padding-left: max(var(--container-offset), calc((100% - var(--container-width))/2));
+}
+.about_descr{
+    margin: 0;
+    font-weight: 400;
+    font-size: 16px;
+    color: #505977;
+    max-width: 514px;
+}
+.about_descr::not(:last-of-type){
+    margin-bottom: 30px;
+}
+.about_title{
+    max-width: 514px;
+    margin-bottom: 25px;
+}
+.about_btn{
+    margin-top: auto;
+}
+.about-revers{
+    background: var(--light-grey);
+}
+.about-revers .about_content{
+    flex-direction: row-reverse;
+}
+.about_info-revers{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 50%;
+    padding-top: 72px;
+    padding-bottom: 54px;
+    padding-right: max(var(--container-offset), calc((100% - var(--container-width))/2));;
+    padding-left: 50px;
+}

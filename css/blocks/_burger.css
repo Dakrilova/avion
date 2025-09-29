@@ -1,0 +1,53 @@
+.burger{
+    position: relative;
+    display: none;
+    width: 14px;
+    height: 16px;
+}
+.border_line{
+    position: absolute;
+    left: 50%;
+    transform:  translateX(-50%) ;
+    width: 12px;
+    height: 1px;
+    background-color: var(--dark-primary);
+    transition: opacity 0.3s ease;
+
+}
+.border_line:first-child{
+    top: 3px;
+
+}
+.border_line:nth-child(2){
+    top: 6px;
+    
+}
+.border_line:nth-child(3){
+    top: 9px;
+    
+}
+.border_line:nth-child(4){
+    top: 12px;
+    
+}
+
+.burger--active .border_line:first-child{
+    left: 15%;
+    top: 50%;
+    transform: rotate(45deg);
+
+}
+.burger--active .border_line:nth-child(2){
+    left: 15%;
+        top: 50%;
+    transform: rotate(-45deg);
+    
+}
+.burger--active .border_line:nth-child(3){
+    opacity: 0;
+    
+}
+.burger--active .border_line:nth-child(4){
+    opacity: 0;
+}
+

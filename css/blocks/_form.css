@@ -1,0 +1,25 @@
+.form{
+    display: flex;
+    align-items: center;
+}
+.form_input{
+    border: none;
+    width: 354px;
+    height: 56px;
+    background-color: var(--light-grey);
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--dark-primary);
+    padding-left: 32px;
+    padding-right: 20px;
+}
+.form_input::placeholder{
+    color: rgba(42, 37, 75, 0.2)
+}
+.form_input:focus{
+    outline: none;
+}
+.form_input:focus-visible{
+    outline: 2px dashed var(--dark-primary);
+    outline-offset: var(--outline-offset);
+}

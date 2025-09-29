@@ -1,0 +1,20 @@
+.about-hero{
+    background-color: var(--white);
+}
+.about-hero_content{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding:88px 48px;
+}
+.about-hero_title{
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 140%;
+    margin: 0;
+    color: var(--dark-primary);
+    max-width: 704px;
+}

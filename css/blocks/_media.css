@@ -1,0 +1,81 @@
+@media (max-width: 1280px){
+    .product-info_image img{
+        width: 500px;
+    }
+}
+@media (max-width: 1024.98px){
+    .header_bottom{
+        position: absolute;
+        left: 0;
+        top: 0;
+        z-index: 100;
+        width: 88%;
+        height: 100%;
+        overflow-y: auto;
+        transition: visibility 0.3s ease, transform 0.3s ease;
+        transform: translateX(-100%);
+    }
+    .header_bottom--active{
+        visibility: visible;
+        transform: none;
+    }
+
+    .nav_list{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .header_bottom-container{
+        justify-content: flex-start;
+    }
+    .hero_content{
+        flex-direction: column;
+    }
+    .hero_image{
+        display: none;
+    }
+    .benefits_item{
+        grid-column: 6 span;
+    }
+    .products_item{
+        grid-column: 6 span;
+    }
+    .product_top{
+        width: 100%;
+    }
+    .product_image{
+        width: 100%;
+    }
+    .products_list{
+        row-gap: var(--gap);
+    }
+    .footer_column{
+        grid-column: 6 span;
+    }
+    .footer_top{
+        row-gap: var(--gap);
+    }
+    .product-info_content{
+        flex-direction: column;
+        gap: 40px;
+    }
+    .product-info_text{
+        padding-top: 0;
+    }
+    .cart_content{
+        padding: 40px;
+    }
+    .cart_col--quantity{
+        padding-left: 0;
+    }
+    .cart_row .cart_row--heading .cart_col--quantity{
+        padding-left: 20px;
+    }
+    .burger{
+        display: block;
+    }
+
+}
+@media (max-width: 767.98px){
+
+}
+    

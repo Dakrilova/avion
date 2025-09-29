@@ -1,0 +1,10 @@
+.products_item{
+    grid-column: 3 span;
+}
+.products_item--big{
+    grid-column: 6 span;
+}
+.products{
+    padding-top: 80px;
+    padding-bottom: 56px;
+}

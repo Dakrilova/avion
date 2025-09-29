@@ -1,0 +1,69 @@
+.footer{
+    padding-top: 58px;
+    background-color: var(--dark-primary);
+}
+.footer_top{
+    padding-bottom: 48px;
+    border-bottom: 1px solid var(--primary);
+}
+.footer_title{
+    margin: 0;
+    font-family: var(--second-family);
+    margin-bottom: 12px;
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--white);
+}
+.footer_link{
+    font-weight: 400;
+    font-size: 14px;
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--main-trs);
+}
+.footer_list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.footer_column{
+    grid-column: 2 span ;
+}
+.footer_column--big{
+    grid-column: 6 span;
+}
+.footer_form .form_input{
+    flex-grow: 1;
+    color: var(--white);
+    background-color: rgb(48, 48, 83);
+}
+.footer_form .form_input::placeholder{
+   color: rgba(255, 255, 255, 0.6);
+}
+.footer_bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+}
+.footer_copyright{
+    font-weight: 400;
+    color: var(--white);
+    font-size: 14px;
+}
+.footer_link:focus{
+    outline: none
+}
+.footer_link:focus-visible::after{
+    outline: 2px dashed var(--dark-primary);
+    outline-offset: (--outline-ofset);
+}
+@media (any-hover: hover){
+    .footer_link:hover{
+
+        color: var(--primary);
+    }
+}
+.footer_link:active{
+    color: var(--border-dark);
+}
